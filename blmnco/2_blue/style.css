@@ -1,0 +1,329 @@
+html, body, div, span, p, b, br, img, h1, h2, h3, h4, h5, h6,footer {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+:root {
+  --fg: #ffffff;
+  --muted: #9a9a9a;
+  --line: rgba(255, 255, 255, 0.14);
+  --accent: #3f51b5;
+}
+
+body {
+  line-height: 1.8;
+  font-size: 14px;
+  color: var(--fg);
+  background-color: #1a1a1a;
+  font-family: "ヒラギノ角ゴ ProN W3", "Hiragino Kaku Gothic ProN", "メイリオ", Meiryo, sans-serif;
+  padding-bottom: 30px; /* フッターの高さ以上に設定 */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  align-self: flex-start;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #1a1a1a;
+}
+
+.body {
+  position: relative;
+  box-sizing: border-box;
+  max-width: 800px;
+  margin: auto;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* 見出しは .body の外にあるので、本文と同じ幅・余白にそろえる */
+h1 {
+  box-sizing: border-box;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 15px 0;
+  font-size: 1.5rem;
+}
+
+.main {
+  display: flex;
+  text-align: justify;
+  align-items: flex-start;
+}
+
+.main:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.ic {
+  flex: 0 0 60px;
+  width: 60px;
+  margin-right: 15px;
+  line-height: 0;
+}
+
+.ic img {
+  max-width: 60px;
+  height: auto;
+  align-self: flex-start;
+}
+
+.p {
+  min-width: 0;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.p b {
+  font-weight: 700;
+}
+
+.time {
+  margin-left: 8px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.system {
+  display: block;
+  margin-bottom: 15px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--fg);
+}
+
+.system + .system {
+  margin-top: -10px;
+}
+
+.success {
+  color: #2196f3;
+}
+
+.fail {
+  color: #f50057;
+}
+
+.result {
+  opacity: 0.6;
+  font-size: 0.85em;
+}
+
+.more {
+  margin: 24px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* 発言者の色 */
+
+.name1 {
+  color: #cbffe9;
+}
+
+.name2 {
+  color: #ff69b4;
+}
+
+.name3 {
+  color: #607d8b;
+}
+
+.name4 {
+  color: #8bc34a;
+}
+
+.name5 {
+  color: #e0e0e0;
+}
+
+.name6 {
+  color: #f44336;
+}
+
+/* 背景画像（旧ログと同じ .background レイヤー） */
+.background {
+  position: fixed;
+  inset: -10px;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("background/bg.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: blur(5px);
+}
+
+/* 見出しのwebフォント */
+h1, h2, h3, h4, h5, .menu, .menu2, .type, .box3::before {
+font-family: 'Kiwi Maru', serif;
+}
+
+
+    h2 {
+        font-size: 250%;
+        margin: 15px auto;
+    }
+
+    h3 {
+        font-size: 120%;
+    }
+
+    h4 {
+        font-size: 120%;
+    }
+
+h1{
+	margin: 30px 0 40px 0;
+	text-align: center;
+}
+
+h2{
+	margin: 0 50px 0 20px;
+}
+
+
+h1 {
+    font-size: 200%;
+    position: relative;
+    padding: 15px 10px;
+    margin: 10px auto;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+h2 {
+    color: #fff;
+    position: relative;
+    padding: 10px 10px;
+	text-align: center;
+    border-radius: 10px;
+    background: rgba(168, 168, 168, 0.5);
+
+}
+
+h3 {
+    position: relative;
+    padding: 5px 10px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: rgba(166, 159, 154, 0.5);
+    text-align: left;
+}
+
+h4 {
+    position: relative;
+    padding: 5px 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: rgba(166, 159, 154, 0.5);
+    text-align: left;
+}
+
+h2 + h3 + h4 {
+    margin-top: -10px;
+}
+
+.footer + h3 {
+    margin-top: 0px;
+}
+
+
+
+.cutin {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    object-position: 0 27%;
+    margin-bottom: 15px;
+}
+
+.cutin_letter p {
+  position: absolute;/*絶対配置*/
+  top: 0;
+  left: 0;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%,-50%);
+  -webkit-transform: translate(-50%,-50%);
+  transform: translate(-50%,-50%);
+  margin:0;
+  padding:0;
+  }
+
+.cutin_letter.epi{
+	
+  	margin: 0em;
+}
+.cutin_letter.epi p {
+  left: calc(24px);;
+  top: calc(80% - 24px);
+  -ms-transform: translate(0,0);
+  -webkit-transform: translate(0,0);
+  text-align: right;
+  }
+  
+.cutin_letter img {
+	width: 600px;
+	height: 150px;
+	object-fit: cover;
+  	margin: 1.0em;
+  	/*-webkit-filter: opacity(50%);
+  	filter: opacity(50%);*/
+  	-webkit-filter: brightness(50%);
+  	filter:brightness(50%); 
+  }
+.cutin_letter.epi img {
+	width: 120px;
+	height: 300px;
+  }
+
+
+.footer {
+    position: fixed;
+    color: rgb(255, 255, 255);
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 0px;
+    padding-left: 20%;
+    padding-right: 20%;
+    padding-top: 5px;
+    padding-bottom: 25px;
+    background: rgb(172, 209, 187);
+    display: flex;
+    justify-content: space-around;
+    z-index: 10;
+    font-weight: bold;
+}
+
+
+/* フッターのリンク色を変える場合は以下を編集 */
+
+a:link.page {
+    color: rgb(73, 179, 91);
+}
+
+a:visited.page {
+    color: rgb(141, 149, 68);
+}
+
+a:hover.page {
+    color: rgb(166, 159, 154);
+    transition: color 0.5s
+}
+
+/* /フッターのリンク色 */
